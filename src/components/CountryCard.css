@@ -1,0 +1,15 @@
+.country-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.country-card__flag {
+  height: 160px;
+  background: #e2e8f0;
+}
+
+.country-card__content {
+  padding: 1rem;
+}
